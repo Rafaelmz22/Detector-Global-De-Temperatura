@@ -169,11 +169,11 @@ resultado_label.grid(row=7, column=0,columnspan=2,padx=10,pady=10)
 #----------------ACTUALIZAR EL TIEMPO-------------- 
 def actualizar_hora():
     ahora = datetime.now()
-    tiempo.config(text=f"Hora actual: {ahora.strftime('%H:%M:%S')}")
-    tiempo.after(1000, actualizar_hora)  # se actualiza cada segundo
+    tiempo.config(text=f" {ahora.strftime('%d/%m/%Y %H:%M:%S')}")
+    tiempo.after(1000, actualizar_hora)
 
 tiempo = tk.Label(mi_frame, fg="black", font=("Times New Roman", 10))
-tiempo.grid(row=10,column=0, padx=5, pady=5,)
+tiempo.grid(row=1,column=0, padx=5, pady=5,rowspan=1)
 actualizar_hora()
 
 #-------------------CHECK BUTON------------------------------
